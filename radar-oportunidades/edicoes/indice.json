@@ -1,6 +1,13 @@
 {
   "edicoes": [
     {
+      "pasta": "edicoes/ed-07",
+      "data": "08/12/2026",
+      "oportunidades": 5,
+      "numero": "07",
+      "mes": "Dezembro 2026"
+    },
+    {
       "pasta": "edicoes/ed-06",
       "data": "16/11/2026",
       "oportunidades": 10,

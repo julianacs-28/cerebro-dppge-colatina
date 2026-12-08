@@ -1,0 +1,79 @@
+{
+  "numero": "07",
+  "mes": "Dezembro 2026",
+  "dataEnvio": "08/12/2026",
+  "destaque": {
+    "status": "NOVO",
+    "categoria": "pesquisa",
+    "origem": "Coord. de Pesquisa",
+    "titulo": "Vulnerabilidades em Eventos Climáticos Extremos — CNPq/MCTI/FNDCT (Chamada CT-HIDRO nº 27/2026)",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+    "resumo": "Vulnerabilidades em Eventos Climáticos Extremos — CNPq/MCTI/FNDCT (Chamada CT-HIDRO nº 27/2026) apoia projetos de pesquisa, desenvolvimento e inovação voltados à identificação de vulnerabilidades e à criação de soluções para redução dos riscos associados a eventos extremos. A chamada integra o Programa de Monitoramento e Enfrentamento de Desastres Climáticos — SOS Clima Brasil.",
+    "prazo": "01/02/2027",
+    "valor": "Conforme chamada",
+    "publico": "Pesquisadores vinculados a instituições elegíveis que atendam aos requisitos da chamada",
+    "imagem": "",
+    "ctaTexto": "Acessar Chamada CT-HIDRO nº 27/2026 →",
+    "institucional": false
+  },
+  "categorias": {
+    "pesquisa": [
+      {
+        "status": "NOVO",
+        "origem": "Coord. de Pesquisa",
+        "titulo": "Programa Lélia Gonzalez — CNPq/MIR (Chamada nº 23/2026)",
+        "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "resumo": "Programa Lélia Gonzalez — CNPq/MIR (Chamada nº 23/2026) apoia pesquisas sobre os processos de formação e reprodução das desigualdades étnico-raciais e seus efeitos na ciência, na educação e na sociedade brasileira, destinado a pesquisadores que atendam aos requisitos da chamada.",
+        "prazo": "01/03/2027",
+        "valor": "Conforme chamada",
+        "publico": "Pesquisadores que atendam aos requisitos da chamada",
+        "imagem": "",
+        "local": ""
+      },
+      {
+        "status": "NOVO",
+        "origem": "Coord. de Pesquisa",
+        "titulo": "Ciência, Tecnologia e Inovação para Enfrentamento ao Feminicídio e às Violências de Gênero — CNPq (Chamada nº 38/2026)",
+        "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
+        "resumo": "Ciência, Tecnologia e Inovação para Enfrentamento ao Feminicídio e às Violências de Gênero — CNPq (Chamada nº 38/2026) apoia projetos de pesquisa e inovação relacionados à proteção, prevenção e enfrentamento ao feminicídio e às violências contra as mulheres, destinado a pesquisadores elegíveis de todo o Brasil.",
+        "prazo": "02/03/2027",
+        "valor": "Conforme chamada",
+        "publico": "Pesquisadores vinculados a instituições elegíveis de todo o Brasil",
+        "imagem": "",
+        "local": ""
+      }
+    ],
+    "internac": [
+      {
+        "status": "FLUXO CONTÍNUO",
+        "origem": "Núcleo de Rel. Internacionais",
+        "titulo": "Programa Horizonte Europa 2021–2027 — Fapes",
+        "link": "https://fapes.es.gov.br/Media/Editais/Diretrizes_Fapes_Horizon_Europe_2021-2027-DITEC_-_16-09-25.pdf",
+        "resumo": "Programa Horizonte Europa 2021–2027 — Fapes apoia a participação de pesquisadores do Espírito Santo como copesquisadores principais em consórcios internacionais vinculados ao Horizonte Europa. A Fapes pode financiar até 25 mil euros por ano de projeto, observadas as condições das diretrizes e o prazo específico de cada chamada europeia.",
+        "prazo": "",
+        "valor": "Até 25 mil euros por ano de projeto",
+        "publico": "Pesquisadores do Espírito Santo participantes de consórcios internacionais do Horizonte Europa",
+        "imagem": "",
+        "local": ""
+      }
+    ],
+    "bolsas": [
+      {
+        "status": "NOVO",
+        "origem": "Coord. de Rel. Institucionais",
+        "titulo": "Programa Nossa Bolsa 2027 — Fapes (Edital nº 31/2026)",
+        "link": "https://fapes.es.gov.br/media/Editais/edital-31-2026-programa-nossa-bolsa-2027-e-anexos.pdf?v=1796135836000",
+        "resumo": "Programa Nossa Bolsa 2027 — Fapes (Edital nº 31/2026) oferece bolsas integrais em cursos de graduação de instituições privadas do Espírito Santo, destinado a estudantes de baixa renda que atendam aos critérios do edital. Estão previstas 1.009 bolsas em 35 cursos.",
+        "prazo": "20/01/2027",
+        "valor": "1.009 bolsas integrais de graduação",
+        "publico": "Estudantes de baixa renda residentes no Espírito Santo que atendam aos critérios do edital",
+        "imagem": "",
+        "local": ""
+      }
+    ],
+    "evento": [],
+    "premiacoes": [],
+    "extensao": []
+  },
+  "informes": []
+}
